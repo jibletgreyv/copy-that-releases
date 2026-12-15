@@ -74,4 +74,4 @@ The ring icon shows status at a glance — teal when everything's fine, amber wh
 
 ## Questions or problems
 
-This is an early version and it's improving quickly. If something looks wrong or confusing, take a screenshot and send it to [your name / email].
+This is an early version and it's improving quickly. If something looks wrong or confusing, take a screenshot and send it to daniel@sweeneyandsons.tv.
