@@ -45,16 +45,16 @@ Pick a source folder (or a whole drive) and a backup drive. Copy That! keeps the
 
 ## Offload — verified copies to archive drives
 
-Drag in what you're copying and the drives it's going to. Every source is copied to every destination, and every file is checksum-verified on every drive. Nothing is ever deleted or overwritten.
+Drag in what you're copying and the drives it's going to. Every source is copied to every destination, and every file is checksum-verified on every drive. Nothing is ever deleted or overwritten. Progress shows how much is left and roughly when it'll finish.
 
 Offload has two modes. Copy That! picks one based on what you drop in, and you can switch it with the toggle at the top.
 
-**Card offload** — for camera cards and recorder drives from a shoot
+**Footage Dump** — for camera cards and recorder drives from a shoot
 - Organized automatically into `Event / Shoot date / Source name /` on each destination.
 - The shoot date is suggested from the clips — always double-check it.
 - Camera folder structures are copied exactly as-is, never rearranged.
 
-**Archive copy** — for finished projects and other folders
+**Project Archive** — for finished projects and other folders
 - Each folder is copied as-is, with its **exact name**, onto each archive drive — at the top level, or inside a folder you choose.
 - No event folders, dates or renaming, so project links keep working from the archive.
 - If a folder is already on the archive drive, matching files are checked and skipped; anything different is never overwritten and is listed in the report.
