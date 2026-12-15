@@ -3,7 +3,7 @@
 A lightweight Mac backup app built for post-production and ingest. It does two jobs well:
 
 - **Mirrors** — keeps a backup drive an exact 1:1 copy of your project folders, automatically, on a schedule.
-- **Offload** — copies camera and recorder media onto one or more archive drives and proves every file arrived intact before you wipe the card.
+- **Offload** — copies camera cards, recorder drives and finished projects onto one or more archive drives, and proves every file arrived intact before you wipe or remove anything.
 
 ### ⬇️ [Download the latest version](https://github.com/jibletgreyv/copy-that-releases/releases/latest)
 
@@ -13,13 +13,13 @@ Open that link and click the **.dmg** file under **Assets**.
 
 ## Requirements
 
-- Mac with Apple Silicon (M1 or newer)
-- macOS 15 Sequoia or later
+- Any Mac — Apple Silicon or Intel
+- macOS 14 Sonoma or later
 
 ## Installing (one time)
 
 1. Open the downloaded **.dmg** and drag **Copy That!** onto the **Applications** folder.
-2. Open **Copy That!** from Applications. macOS will say it can't verify the developer — click **Done** (not Move to Trash).
+2. Open **Copy That!** from Applications. macOS will say it can't verify the developer — click **Done** or **Cancel** (not Move to Trash).
 3. Open **System Settings → Privacy & Security**, scroll down to the message about Copy That!, and click **Open Anyway**. Enter your password.
 4. Copy That! opens and a ring icon appears in your menu bar.
 5. In Copy That!, click the **gear icon** (Settings):
@@ -34,6 +34,7 @@ That's the only setup. **Updates install themselves** — Copy That! checks once
 
 Pick a source folder (or a whole drive) and a backup drive. Copy That! keeps the backup an exact copy.
 
+- **Runs on a fixed schedule** — for example every hour, on the hour.
 - **Only what changed is copied**, and every copy is read back and fingerprint-checked before it counts.
 - **Identical names and folder structure**, so project file links hold up if you ever have to work from the backup.
 - **Finder tags carry over** and stay in sync as you change them.
@@ -42,24 +43,34 @@ Pick a source folder (or a whole drive) and a backup drive. Copy That! keeps the
 - **Full verify** — on a schedule you set, every file on both drives is fingerprinted and compared.
 - **Travels with your drives** — mirror settings are stored on the drives themselves. Plug the pair into another Mac running Copy That! and it picks up right where it left off. If both drives are unplugged it pauses quietly; if only one is missing, you get a single notification.
 
-## Offload — verified ingest
+## Offload — verified copies to archive drives
 
-Drag in your source drives (camera cards, recorder SSDs) and your destination drives (archive drives). Every source is copied to every destination.
+Drag in what you're copying and the drives it's going to. Every source is copied to every destination, and every file is checksum-verified on every drive. Nothing is ever deleted or overwritten.
 
-- **Organized automatically:** `Event / Shoot date / Source name /` on each destination. The shoot date is suggested from the clips — always double-check it.
-- **Copied exactly as-is.** Camera folder structures are never rearranged.
-- **Nothing is deleted or overwritten**, ever.
-- **Every file is checksum-verified on every destination.**
-- **A pass/fail report** is saved next to the footage in `_Copy That Reports`, along with a checksum list.
+Offload has two modes. Copy That! picks one based on what you drop in, and you can switch it with the toggle at the top.
 
-> **Don't wipe a card until Copy That! says _VERIFIED · SAFE TO WIPE_.**
-> If anything fails, the report lists exactly which files and why. Run the offload again — files that already passed are skipped.
+**Card offload** — for camera cards and recorder drives from a shoot
+- Organized automatically into `Event / Shoot date / Source name /` on each destination.
+- The shoot date is suggested from the clips — always double-check it.
+- Camera folder structures are copied exactly as-is, never rearranged.
+
+**Archive copy** — for finished projects and other folders
+- Each folder is copied as-is, with its **exact name**, onto each archive drive — at the top level, or inside a folder you choose.
+- No event folders, dates or renaming, so project links keep working from the archive.
+- If a folder is already on the archive drive, matching files are checked and skipped; anything different is never overwritten and is listed in the report.
+
+**Both modes**
+- Each destination shows its **format and free space** (APFS, ExFAT, Mac OS Extended…). Copy That! warns you before starting if a drive can't take the job — for example FAT32 drives can't hold files of 4 GB or more, and Macs can't write to NTFS drives.
+- A **pass/fail report** and checksum list are saved on each destination in `_Copy That Reports`.
+
+> **Don't wipe a card or remove the originals until Copy That! says _VERIFIED_.**
+> If anything fails, the report lists exactly which files and why. Run it again — files that already passed are skipped.
 
 ---
 
 ## The menu bar
 
-The ring icon shows status at a glance — teal when everything's fine, amber when something needs a look, red when there's a problem — and the time until the next backup (you can change this in Settings). Click it for a quick view of every mirror, live progress, and a **Back up now** button.
+The ring icon shows status at a glance — teal when everything's fine, amber when something needs a look, red when there's a problem — plus the time until the next backup (you can change this in Settings). Click it for a quick view of every mirror, live progress, and a **Back up now** button.
 
 ## Questions or problems
 
